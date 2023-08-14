@@ -28,4 +28,28 @@ g. What is the length of each of the first six TCP segments (HTTP POST)?
 ![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/42e4e3b8-7b9f-460f-a0a0-4a2a0adc77da)
 ![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/f31a0d10-bd3b-4d8c-b2ce-4278764f6ae3)
 
+h. Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question?
+
+There is no re-transmitted packet in the file as no packets were displayed where "tcp.analysis.retransmission" and "tcp.analysis.fast_retransmission" filter was used.
+![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/aa2cd309-3672-44b3-b8e2-f8fe54f075a6)
+![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/66046fbc-30a8-461c-9d74-fcabc41f2089)
+
+***
+
+
+
+
+### **UDP**
+
+2. Open the pcap file “udp” in Wireshark to answer the following questions
+
+j. Select one UDP packet from your trace. From this packet, determine how many fields the are in the UDP header. Name these fields.
+![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/ac310728-5410-476d-8517-3f72d552a546)
+
+k. By consulting the displayed information in Wireshark’s packet content field for this packet, determine the length (in bytes) of each of the UDP header fields.
+![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/ecccb248-b57c-44db-8c2d-8f6dc12dc25b)
+
+l. The value in the Length field is the length of what? Verify your claim with your captured UDP packet.
+
+![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/355eaf36-de17-4a32-8d2c-11164e3c4b6d)
 
