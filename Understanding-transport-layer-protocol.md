@@ -41,7 +41,7 @@ i. What is the throughput (bytes transferred per unit time) for the TCP connecti
 
 Throughput is the Calculation of successful data transferred from source to destination within the time period. Higher Throughput means reliable fast data transfer, to calculate the Throughput in wireshark, Take the First ACK Packet (1 Byte No.4 Segment) and Last ACK Packet (164091 Bytes No.203 Segment), Find Difference Between Them Total Data = 164091 - 1 = 164090. Total Transmission time can be calculated by the Difference of Time in First ACK Segment (0.026477 seconds in No.4 Segment) and the Time in Last ACK Segment (5.455830 seconds in No.203 Segment), Therefore Total time is 5.455830 - 0.026477 = 5.4294. Therefore, Throughput of this TCP Connection = Total Data Transmitted / Total Time.
 
-Throughput = 164090 / 5.4294 = 30222 Bytes/Sec.
+      Throughput = 164090 / 5.4294 = 30222 Bytes/Sec.
 
 
 ***
