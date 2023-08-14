@@ -53,3 +53,13 @@ l. The value in the Length field is the length of what? Verify your claim with y
 
 ![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/355eaf36-de17-4a32-8d2c-11164e3c4b6d)
 
+m. What is the protocol number for UDP? Give your answer in both hexadecimal and decimal notation.
+![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/d2321cb5-1612-4aa9-8e87-f2e690278fc8)
+
+n. Examine a pair of UDP packets in which your host sends the first UDP packet and the second UDP packet is a reply to this first UDP packet. (Hint: for a second packet to be sent in response to a first packet, the sender of the first packet should be the destination of the second packet). Describe the relationship between the port numbers in the two packets.?
+
+The source port of the UDP packet sent by the host is the same as the destination port of the reply packet, and conversely the destination port of the UDP packet sent by the host is the same as the source port of the reply packet.
+![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/a07dbd83-7b99-4c0f-8ac3-63e986ef0fa4)
+![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/92447543-9135-4503-868a-f60e4e99c935)
+
+
