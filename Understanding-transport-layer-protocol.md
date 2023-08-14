@@ -34,6 +34,10 @@ There is no re-transmitted packet in the file as no packets were displayed where
 ![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/aa2cd309-3672-44b3-b8e2-f8fe54f075a6)
 ![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/66046fbc-30a8-461c-9d74-fcabc41f2089)
 
+There is no retransmission of packets. This can be concluded by observing the graph which is increasing monotonically.
+![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/100d53ef-d9c9-4335-8109-14bd23e51227)
+
+
 ***
 
 
