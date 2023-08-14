@@ -37,6 +37,12 @@ There is no re-transmitted packet in the file as no packets were displayed where
 There is no retransmission of packets. This can be concluded by observing the graph which is increasing monotonically.
 ![image](https://github.com/RagulKrishnan21/Understanding_transport_layer_protocol/assets/140303514/100d53ef-d9c9-4335-8109-14bd23e51227)
 
+i. What is the throughput (bytes transferred per unit time) for the TCP connection? Explain how you calculated this value.
+
+Throughput is the Calculation of successful data transferred from source to destination within the time period. Higher Throughput means reliable fast data transfer, to calculate the Throughput in wireshark, Take the First ACK Packet (1 Byte No.4 Segment) and Last ACK Packet (164091 Bytes No.203 Segment), Find Difference Between Them Total Data = 164091 - 1 = 164090. Total Transmission time can be calculated by the Difference of Time in First ACK Segment (0.026477 seconds in No.4 Segment) and the Time in Last ACK Segment (5.455830 seconds in No.203 Segment), Therefore Total time is 5.455830 - 0.026477 = 5.4294. Therefore, Throughput of this TCP Connection = Total Data Transmitted / Total Time.
+
+Throughput = 164090 / 5.4294 = 30222 Bytes/Sec.
+
 
 ***
 
